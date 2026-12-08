@@ -122,31 +122,36 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Art Institute Of Chicago Agentic Access](https://apis.io/agentic-access/art-institute-of-chicago/art-institute-of-chicago-agentic-access/)
+- [Art Institute of Chicago Agentic Access](https://apis.io/agentic-access/art-institute-of-chicago/art-institute-of-chicago-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
 - [Agent](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-agent/)
 - [Artwork](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-artwork/)
+- [Config](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-config/)
 - [Exhibition](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-exhibition/)
 - [Gallery](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-gallery/)
+- [GenericResource](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-generic-resource/)
+- [Info](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-info/)
+- [Pagination](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-pagination/)
 - [Place](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-place/)
 - [Product](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-product/)
+- [SearchHit](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-search-hit/)
 - [Tour](https://apis.io/schemas/art-institute-of-chicago/art-institute-of-chicago-tour/)
 
 #### JSON Structure (7)
 
 Data models expressed in JSON Structure.
 
-- [Art Institute Of Chicago Agent Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-agent-structure/)
-- [Art Institute Of Chicago Artwork Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-artwork-structure/)
-- [Art Institute Of Chicago Exhibition Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-exhibition-structure/)
-- [Art Institute Of Chicago Gallery Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-gallery-structure/)
-- [Art Institute Of Chicago Place Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-place-structure/)
-- [Art Institute Of Chicago Product Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-product-structure/)
-- [Art Institute Of Chicago Tour Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-tour-structure/)
+- [Art Institute of Chicago Agent Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-agent-structure/)
+- [Art Institute of Chicago Artwork Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-artwork-structure/)
+- [Art Institute of Chicago Exhibition Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-exhibition-structure/)
+- [Art Institute of Chicago Gallery Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-gallery-structure/)
+- [Art Institute of Chicago Place Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-place-structure/)
+- [Art Institute of Chicago Product Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-product-structure/)
+- [Art Institute of Chicago Tour Structure](https://apis.io/json-structure/art-institute-of-chicago/art-institute-of-chicago-tour-structure/)
 
 #### JSON-LD (1)
 
@@ -164,14 +169,14 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Art Institute Of Chicago Agents List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-agents-list-example/)
-- [Art Institute Of Chicago Artworks List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-artworks-list-example/)
-- [Art Institute Of Chicago Exhibitions List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-exhibitions-list-example/)
-- [Art Institute Of Chicago Exhibitions Search Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-exhibitions-search-example/)
-- [Art Institute Of Chicago Galleries List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-galleries-list-example/)
-- [Art Institute Of Chicago Places List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-places-list-example/)
-- [Art Institute Of Chicago Products List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-products-list-example/)
-- [Art Institute Of Chicago Tours List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-tours-list-example/)
+- [Art Institute of Chicago Agents List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-agents-list-example/)
+- [Art Institute of Chicago Artworks List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-artworks-list-example/)
+- [Art Institute of Chicago Exhibitions List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-exhibitions-list-example/)
+- [Art Institute of Chicago Exhibitions Search Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-exhibitions-search-example/)
+- [Art Institute of Chicago Galleries List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-galleries-list-example/)
+- [Art Institute of Chicago Places List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-places-list-example/)
+- [Art Institute of Chicago Products List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-products-list-example/)
+- [Art Institute of Chicago Tours List Example](https://apis.io/examples/art-institute-of-chicago/art-institute-of-chicago-tours-list-example/)
 
 #### Collections (38)
 
@@ -204,6 +209,34 @@ Postman and Open Collection request collections.
 - [Art Institute of Chicago Public Agent Roles Mobile Sounds API](https://apis.io/collections/art-institute-of-chicago/open-art-institute-of-chicago-mobile-sounds-api/)
 - …and 13 more published on APIs.io
 
+#### Overlays (23)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Art Institute of Chicago Agent Roles Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-agent-roles-api-certification-overlay/)
+- [Art Institute of Chicago Agent Types Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-agent-types-api-certification-overlay/)
+- [Art Institute of Chicago Agents Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-agents-api-certification-overlay/)
+- [Art Institute of Chicago Articles Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-articles-api-certification-overlay/)
+- [Art Institute of Chicago Artists Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-artists-api-certification-overlay/)
+- [Art Institute of Chicago Artwork Date Qualifiers Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-artwork-date-qualifiers-api-certification-overlay/)
+- [Art Institute of Chicago Artwork Place Qualifiers Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-artwork-place-qualifiers-api-certification-overlay/)
+- [Art Institute of Chicago Artwork Types Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-artwork-types-api-certification-overlay/)
+- [Art Institute of Chicago Artworks Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-artworks-api-certification-overlay/)
+- [Art Institute of Chicago Category Terms Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-category-terms-api-certification-overlay/)
+- [Art Institute of Chicago Digital Publication Articles Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-digital-publication-articles-api-certification-overlay/)
+- [Art Institute of Chicago Digital Publications Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-digital-publications-api-certification-overlay/)
+- [Art Institute of Chicago Educator Resources Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-educator-resources-api-certification-overlay/)
+- [Art Institute of Chicago Event Occurrences Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-event-occurrences-api-certification-overlay/)
+- [Art Institute of Chicago Event Programs Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-event-programs-api-certification-overlay/)
+- [Art Institute of Chicago Events Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-events-api-certification-overlay/)
+- [Art Institute of Chicago Exhibitions Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-exhibitions-api-certification-overlay/)
+- [Art Institute of Chicago Galleries Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-galleries-api-certification-overlay/)
+- [Art Institute of Chicago Generic Pages Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-generic-pages-api-certification-overlay/)
+- [Art Institute of Chicago Highlights Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-highlights-api-certification-overlay/)
+- [Art Institute of Chicago Hours Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-hours-api-certification-overlay/)
+- [Art Institute of Chicago Images Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-images-api-certification-overlay/)
+- [Art Institute of Chicago Landing Pages Api Certification Overlay](https://apis.io/overlays/art-institute-of-chicago/art-institute-of-chicago-landing-pages-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -215,19 +248,19 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Art Institute Of Chicago Domain Security](https://apis.io/security/art-institute-of-chicago/art-institute-of-chicago-domain-security/)
+- [Art Institute of Chicago Domain Security](https://apis.io/security/art-institute-of-chicago/art-institute-of-chicago-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Art Institute Of Chicago Plans Pricing](https://apis.io/plans/art-institute-of-chicago/art-institute-of-chicago-plans-pricing/)
+- [Art Institute of Chicago Plans Pricing](https://apis.io/plans/art-institute-of-chicago/art-institute-of-chicago-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Art Institute Of Chicago Rate Limits](https://apis.io/rate-limits/art-institute-of-chicago/art-institute-of-chicago-rate-limits/)
+- [Art Institute of Chicago Rate Limits](https://apis.io/rate-limits/art-institute-of-chicago/art-institute-of-chicago-rate-limits/)
 
 ## Where to find this API
 
